@@ -372,3 +372,5 @@ aplikasi iPhone. 7. Buka OBS dan pilih **iPhone 4S Webcam**.
 Jika aplikasi iPhone terhapus, pasang ulang `.deb` cadangan melalui
 metode instalasi yang sesuai untuk iOS 6.1.3 jailbreak. Simpan salinan
 paket dan jangan mengandalkan source saja.
+
+made with ChatGPT Go, thx you, LOL
