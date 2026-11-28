@@ -1,0 +1,8 @@
+Package: com.4swebcam
+Name: Webcam
+Version: 0.2.0
+Architecture: iphoneos-arm
+Description: USB and Wi-Fi camera streamer for iPhone 4S and Linux
+Maintainer: Prototype
+Author: Prototype
+Section: Multimedia
